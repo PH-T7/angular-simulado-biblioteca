@@ -1,0 +1,13 @@
+<h3>Lista de Livros Cadastrados</h3>
+
+<ul>
+  @for (livro of livros; track livro.id) {
+  <li>
+    {{ livro.titulo }}
+
+    <button (click="remover(livro.id)" )>remover</button>
+  </li>
+  }@empty{
+  <p>Nenhum livro cadastrado.</p>
+  }
+</ul>
